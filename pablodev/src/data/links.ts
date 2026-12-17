@@ -24,6 +24,8 @@ export const COMPANY_SITES: Record<string, string> = {
 // Verification links by certificate id (see certs.groups and certs.education
 // in the i18n files). An id with no entry here renders without a link.
 export const CERT_LINKS: Record<string, string> = {
+  "partner-claude-code":
+    "https://www.credly.com/badges/ae43951b-c60f-41ec-9b6d-db70c7de8b7e",
   "claude-101": "https://verify.skilljar.com/c/zempnhhhvet8",
   "mcp-intro": "https://verify.skilljar.com/c/6pds6k4qzkjc",
   "mcp-advanced": "https://verify.skilljar.com/c/inm7fxe2xnud",

@@ -172,11 +172,13 @@
         "issuer": "Anthropic",
         "date": "2026",
         "items": [
+          { "id": "partner-claude-code", "name": "Claude Partner Badge: Claude Code" },
           { "id": "claude-101", "name": "Claude 101" },
           { "id": "mcp-intro", "name": "Introduction to Model Context Protocol" },
           { "id": "mcp-advanced", "name": "Model Context Protocol: Advanced Topics" },
           { "id": "agent-skills", "name": "Introduction to Agent Skills" },
-          { "id": "claude-cowork", "name": "Introduction to Claude Cowork" }
+          { "id": "claude-cowork", "name": "Introduction to Claude Cowork" },
+          { "id": "ccd-foundations-prep", "name": "Claude Certified Developer: Foundations Prep Course" }
         ]
       },
       {
